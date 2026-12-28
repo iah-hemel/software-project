@@ -1,0 +1,50 @@
+PROJECT: Employee Performance Prediction and Analytics System
+
+ROLE: Team Leader
+
+T-01: Login to System
+User Story: I can manage team activities.
+Acceptance Criteria: After successful login, the system displays the Team Leader dashboard.
+
+T-02: View Employee List
+User Story: I can manage my team.
+Acceptance Criteria: The system displays the list of team members.
+
+T-03: Assign Employees to Project
+User Story: I can organize work efficiently.
+Acceptance Criteria: The selected employees are successfully assigned to the project.
+
+T-04: Record Performance Data
+User Story: I can track employee progress.
+Acceptance Criteria: The system saves and updates employee performance data.
+
+T-05: View Team Analytics
+User Story: I can evaluate team performance.
+Acceptance Criteria: The system displays team performance graphs.
+
+T-06: View Dashboard
+User Story: I can monitor team activities easily.
+Acceptance Criteria: The dashboard loads and displays the available analytics.
+
+T-07: Monitor Employee Attendance
+User Story: I can track team members' regularity.
+Acceptance Criteria: The system displays employee attendance records correctly.
+
+T-08: Set Task Deadlines
+User Story: I can ensure timely task completion.
+Acceptance Criteria: The assigned task deadlines are saved and displayed in the system.
+
+T-09: View Individual Employee Performance
+User Story: I can evaluate each team member's contribution.
+Acceptance Criteria: The system displays individual employee performance details.
+
+T-10: Compare Team Members' Performance
+User Story: I can identify performance differences within my team.
+Acceptance Criteria: The system displays a performance comparison of team members.
+
+TRELLO BOARD STATUS:
+To do: 0 cards
+In progress: 0 cards
+Done:
+- T-01: Login to System
+- T-02: View Employee List
