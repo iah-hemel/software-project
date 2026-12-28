@@ -1,0 +1,44 @@
+PROJECT: Employee Performance Prediction and Analytics System
+
+MEMBER: Salman Abdullah
+ROLE: Administrator
+
+T-01: Register
+User Story: I can create an account.
+Acceptance Criteria: A new account is created successfully after all required information is entered.
+
+T-02: Log in with Username and Password
+User Story: I can securely access the system.
+Acceptance Criteria: The system verifies the username and password and displays the admin dashboard after successful login.
+
+T-03: Manage Employee Records
+User Story: I can maintain accurate employee data.
+Acceptance Criteria: The administrator can add, update, view, and delete employee records successfully.
+
+T-04: Remove Employee
+User Story: I can keep the employee database up to date.
+Acceptance Criteria: A confirmation message appears before deletion, and the employee record is removed after confirmation.
+
+T-05: View Organization Performance
+User Story: I can monitor overall company performance.
+Acceptance Criteria: The system displays organization performance data and analytics.
+
+T-06: View Graphical Dashboard
+User Story: I can analyze data easily.
+Acceptance Criteria: The dashboard displays relevant data using charts and graphs.
+
+T-07: Add New Employee
+User Story: I can record new hires in the system.
+Acceptance Criteria: After entering valid details, a new employee record is saved and appears in the employee list.
+
+T-08: Search and Filter Employee Records
+User Story: I can quickly find specific employee information.
+Acceptance Criteria: The system displays matching results when a name, ID, or department is entered.
+
+T-09: Generate Employee Reports
+User Story: I can review attendance, payroll, and performance data.
+Acceptance Criteria: The system generates a report that can be viewed or downloaded as a PDF/Excel file.
+
+T-10: Reset or Change My Password
+User Story: I can keep my account secure.
+Acceptance Criteria: After a valid request, the password is updated, and a success message is displayed.
