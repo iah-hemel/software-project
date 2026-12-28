@@ -1,6 +1,6 @@
 PROJECT: Employee Performance Prediction and Analytics System
 
-MEMBER: Ibn Abir Hossan Hemel
+MEMBER: Ashikur Rahman Hemel
 ROLE: HR Manager
 
 T-01: Login to HR Dashboard
