@@ -1,0 +1,52 @@
+PROJECT: Employee Performance Prediction and Analytics System
+
+MEMBER: Udipto Kumar Bhowmik
+ROLE: Data Analyst
+
+T-01: Login to System
+User Story: I can securely access analytical features.
+Acceptance Criteria: After successful login, the Data Analyst dashboard is displayed.
+
+T-02: View My Profile
+User Story: I can check my account information.
+Acceptance Criteria: The system displays the Data Analyst profile details.
+
+T-03: Update My Profile
+User Story: My account information stays accurate.
+Acceptance Criteria: The system saves the updated profile information successfully.
+
+T-04: Change Password
+User Story: My account remains secure.
+Acceptance Criteria: The system verifies the current password and updates it successfully.
+
+T-05: Recover Password
+User Story: I can regain access if I forget it.
+Acceptance Criteria: OTP/email verification is sent.
+
+T-06: View Analytical Dashboard
+User Story: I understand employee performance data easily.
+Acceptance Criteria: The dashboard displays charts, statistics and performance indicators.
+
+T-07: View Historical Performance Data
+User Story: I can study past performance patterns.
+Acceptance Criteria: The system displays available historical performance records.
+
+T-08: Analyze Performance Trends
+User Story: I can identify patterns and changes in performance.
+Acceptance Criteria: The system displays performance trends based on available data.
+
+T-09: Compare Employee and Team Performance
+User Story: I can identify differences in performance.
+Acceptance Criteria: The system displays a comparison using relevant performance indicators.
+
+T-10: View Predictive Analytics Results
+User Story: I can understand possible future performance trends.
+Acceptance Criteria: The system displays available prediction results clearly.
+
+T-11: Generate Analytical Reports
+User Story: I can share data-driven insights with management.
+Acceptance Criteria: The system generates a report based on the selected data and analysis.
+
+T-12: View Graphical Representations
+User Story: I can interpret complex data more easily.
+Acceptance Criteria: The system displays appropriate charts and graphs.
