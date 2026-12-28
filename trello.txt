@@ -1,0 +1,44 @@
+PROJECT: Employee Performance Prediction and Analytics System
+
+MEMBER: Ibn Abir Hossan Hemel
+ROLE: Employee
+
+T-01: Login to System
+User Story: I can access my account.
+Acceptance Criteria: Successful login shows user dashboard.
+
+T-02: View My Profile
+User Story: I can check my information.
+Acceptance Criteria: Profile details are displayed.
+
+T-03: Update My Profile
+User Story: My information stays accurate.
+Acceptance Criteria: Updated data is saved successfully.
+
+T-04: Change Password
+User Story: My account is secure.
+Acceptance Criteria: System verifies old password and updates new one.
+
+T-05: Recover Password
+User Story: I don’t lose access.
+Acceptance Criteria: OTP/email verification is sent.
+
+T-06: View Performance History
+User Story: I can track my progress.
+Acceptance Criteria: System shows past performance data.
+
+T-07: View Personal Report
+User Story: I understand my performance.
+Acceptance Criteria: Report is generated and displayed.
+
+T-08: View Dashboard
+User Story: I can see insights.
+Acceptance Criteria: Dashboard shows performance analytics.
+
+T-09: View Notifications
+User Story: I can stay updated about important announcements.
+Acceptance Criteria: System displays notifications and marks them as read.
+
+T-10: Submit Leave Request
+User Story: I can request time off when needed.
+Acceptance Criteria: Employee can submit a leave request, and the system records its status.
