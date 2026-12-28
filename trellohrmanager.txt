@@ -1,0 +1,44 @@
+PROJECT: Employee Performance Prediction and Analytics System
+
+MEMBER: Ashikur Rahman Hemel
+ROLE: HR Manager
+
+T-01: Login to System
+User Story: I can access HR features.
+Acceptance Criteria: Successful login to HR dashboard.
+
+T-02: Add New Employee
+User Story: I can manage workforce.
+Acceptance Criteria: New employee is saved in system database.
+
+T-03: Update Employee Info
+User Story: Employee data stays accurate.
+Acceptance Criteria: Updated information is reflected immediately.
+
+T-04: View Employee List
+User Story: I can monitor all employees.
+Acceptance Criteria: System shows complete employee list.
+
+T-05: View Performance Records
+User Story: I can evaluate employees.
+Acceptance Criteria: Performance data is displayed correctly.
+
+T-06: Generate Performance Report
+User Story: I can support decision-making.
+Acceptance Criteria: Reports are generated with accurate data.
+
+T-07: Identify Underperforming Employees
+User Story: I can take action early.
+Acceptance Criteria: System highlights low-performing employees.
+
+T-08: Get Improvement Suggestions
+User Story: I can improve employee productivity.
+Acceptance Criteria: System provides recommendations.
+
+T-09: View Employee Performance History
+User Story: I can track employees' past performance.
+Acceptance Criteria: System displays historical performance records correctly.
+
+T-10: View Employee Performance Comparison
+User Story: I can compare employee performance.
+Acceptance Criteria: System displays employee performance data correctly.
